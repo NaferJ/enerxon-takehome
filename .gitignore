@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+exploracion_salida.txt
+calidad_salida.txt
+profundo_salida.txt
