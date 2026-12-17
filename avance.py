@@ -54,5 +54,5 @@ if __name__ == "__main__":
 
     salida = avance[["Línea", "pct_juntas", "pct_pulgadas"]]
     salida.columns = ["linea", "pct_juntas", "pct_pulgadas"]
-    salida.to_csv("avance.csv", index=False)
+    salida.to_csv("avance.csv", index=False, encoding="utf-8-sig")
     print(f"avance.csv escrito: {len(salida)} líneas, {int(avance['total_juntas'].sum())} juntas")
