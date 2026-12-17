@@ -44,6 +44,6 @@ mascara_inconsistentes = [not j.startswith(l) for j, l in zip(df["Junta"], df["L
 reportar(df[mascara_inconsistentes]["Junta"], "línea inconsistente con ID de junta")
 
 salida = pd.DataFrame(hallazgos)
-salida.to_csv("errores.csv", index=False)
+salida.to_csv("errores.csv", index=False, encoding="utf-8-sig")
 print(f"errores.csv: {len(salida)} hallazgos")
 print(salida["regla"].value_counts().to_string())
