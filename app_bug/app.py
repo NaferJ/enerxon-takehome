@@ -2,11 +2,13 @@
 Ejecutar: pip install flask openpyxl && python app.py  ->  http://127.0.0.1:5000
 """
 from collections import defaultdict
+from pathlib import Path
+
 from flask import Flask
 from openpyxl import load_workbook
 
 app = Flask(__name__)
-DATA = "../takehome_datos.xlsx"
+DATA = Path(__file__).resolve().parent.parent / "takehome_datos.xlsx"
 
 def load_rows():
     ws = load_workbook(DATA, read_only=True).active
